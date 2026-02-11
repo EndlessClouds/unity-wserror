@@ -149,7 +149,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TransportBugReproServer
   _port: 7777
-  aproxConnectionSlots: 50
+  AproxConnectionSlots: 120
 --- !u!4 &1252078682
 Transform:
   m_ObjectHideFlags: 0

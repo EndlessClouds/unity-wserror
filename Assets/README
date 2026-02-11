@@ -1,0 +1,9 @@
+﻿To repro the bug:
+1. Build Linux IL2CPP server using `Server` scene.
+2. Run it however you want (I used WSL)
+3. Run PlayMode in editor on `SampleScene`.
+4. Enable `Client` game object mono to trigger connections and disable to disconnect them
+5. Do that multiple times with WebSocket connection and ~30 connections.
+6. Server will crash at some point
+
+Not reproable in Editor.
